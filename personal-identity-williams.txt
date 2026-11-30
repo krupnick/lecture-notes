@@ -193,8 +193,14 @@ In this scenario, does it no longer makes sense for you to be afraid of being to
 Williams would say that it still makes sense for you to be afraid now of being tortured tomorrow.
 
 prompt:
-Also, we naturally assume that the person whose psychology is being copied over on to you is otherwise being left alone. They just serve as the source material, but are themselves left unchanged.
+Also, we naturally assume that the person whose psychology is being copied over on to you is otherwise being left alone. They just serve as the source material, but are themselves left unchanged. 
 
+So we naturally think of case 5 like this:
+
+    image:
+    images/williams-guard-case-5-with-donor.svg
+
+prompt:
 Whereas, in the original experiment, Bill doesn't just serve as the source material for Aaron. Bill himself has Aaron's psychology copied on to him.
 
 So to make things more like the original experiment, we could imagine that you are told that, not only will someone else's psychology be copied on to you, before you are tortured, but, by the way, your psychology will also be copied on to that person, before they are given $100k.
@@ -205,31 +211,52 @@ We can call that case 6:
 
 But does this change anything, in terms of your fear of being tortured tomorrow? How does *what will happen to someone else* matter at all?
 
-prompt:
-If you say that it does change things---it's not *you* who gets tortured in this case, but the other person---then shouldn't you say that it's not you who gets tortured in case 5?
-
-And if it's not you who gets tortured in case 5, in what case is it still you?
-
 ### The argument
 
 prompt:
 We could see Williams as arguing as follows:
     argument:
-    (1) If it's you who is tortured in case 6 (and someone else who gets the money) then, in the original experiment, it's Aaron who is tortured (and Bill who gets the money).
-    (2) It's you who is tortured in case 6 (and someone else who gets the money).
-    So (3) In the original experiment, it's Aaron who is tortured (and Bill who gets the money).
+    (1) If it's you who is tortured in case 6,and someone else who gets the money, then, in the original experiment, it's Aaron who is tortured, and Bill who gets the money.
+    (2) It's you who is tortured in case 6, and someone else who gets the money.
+    So (3) In the original experiment, it's Aaron who is tortured, and Bill who gets the money.
 
+
+#### Motivation for the first premise
 
 prompt:
 The motivation for the first premise is simply that the two scenarios are exactly analogous.
 
+#### Motivation for the second premise - where does it stop being you?
+
 prompt:
-The reason to accept the second premise is that it *makes sense* for you to be afraid of being tortured in that case, and that only makes sense if it is *you* who gets tortured in that scenario.
+The reason to accept the second premise is: if we deny that it's you who gets tortured in case 6, then when in this series of cases is it still you being tortured? 
 
-If you would *not* be afraid of being tortured in that case, where do you stop being afraid? Just at case 6? Why not case 5? If at case 5, why not before that?
+prompt:
+Because if it's still you who gets tortured in case 5---replacing your full psychology by copying over from someone else's brain doesn't create a new individual who is not you---then surely the same goes for the person who would have your full psychology copied over on to them. It's still them. 
+
+So if we deny that it's you who gets tortured in case 6, we have to deny that it's you who gets tortured in case 5. 
+
+prompt:
+Should we say that it's still who gets tortured in case 4? So the key move is the move from 4 to 5?
+
+But we could imagine a series of cases between 4 and 5: case 4.00001 to case 4.10000 where each differs only slighly in the extent of psychological change inflicted upon you. 
+
+Is it still you who gets tortured in case 4.00001? Surely, if it's you in case 4, then it's still you in case 4.00001? 
+
+But then it must be you in 4.00002, and thus you in 4.00003, and so on and so forth. So then it would have to be you in case 5. 
+
+prompt:
+So we should we say that it's not who you gets tortured in case 4, but it is who you gets tortured in case 3? But why does the mechanism for how your memories are replaced matter?
+
+prompt:
+Should we say that it's still you who gets tortured in case 2, but not in case 3?
+
+And so on.
 
 
 
-%Short answer questiosn for Williams
-%1. Williams describes a scenario which many people would be tempted to claim is a scenario in which two individuals switch bodies. What is the scenario that Williams describes? Does the psychological criterion imply that the two individuals in his scenario have indeed switched bodies? If so, why does the psychological criterion have that implication?
-%2. Williams provides an argument for thinking that, in the scenario he describes, the two individuals actually have not switched bodies. What is his argument for that conclusion?
+
+
+%Short answer questions for Williams
+
+%1. Williams describes a series of cases in which, "someone in whose power I am tells me that I am going to be tortured tomorrow." What does this person whose power you are under say is going to happen to you prior to being tortured? And why does Williams think that reflecting on this scenario is important? What does he take it to show, and why?
