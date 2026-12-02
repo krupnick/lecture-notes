@@ -1,3 +1,125 @@
 #Personal Identity - Animalism
 ## PHIL-1 Lecture notes
 
+## What is animalism?
+
+prompt:
+Snowdon states animalism as the thesis that:
+    quote:
+    Each of us is identical with, is one and the same thing as, an animal.
+
+Olson characterizes animalism in the same way:
+    quote:
+    When I say that we are animals, I mean that each of us is numerically identical with an animal. There is a certain human organism, and that organism is you. You and it are one and the same. This view has been called "animalism" (not a very nice name, but I haven't got a better one).
+
+prompt:
+On this view, there is an animal that I am identical with, there is an animal that you are identical with, and so on.
+
+
+## Why animalism is not obviously true
+
+prompt:
+This view might seem trivially true. As Olson says, isn't it just obvious that we are animals?
+
+But, as Olson points out, a lot of prominent philosophers, now and throughout history, in Western and non-Western traditions, have denied it. 
+
+Why?
+
+prompt:
+If each of us identical with our animal---the animal that goes where we go, sits where we sit, etc.---then there are *no differences* whatsoever between each of us and our animal.
+
+But, using various examples, philosophers have argued that there *are* differences between a person and their animal.
+
+You and your animal could at least conceivably come apart, which means that you and your animal cannot be one and the same. 
+
+prompt:
+There are two basic ways that could happen:
+    argument:
+    1. Your animal continues on without you. 
+    2. You continue on without your animal.
+
+prompt:
+But what exactly do philosophers who claim these things could happen have in mind? 
+
+
+## Defenses of animalism
+
+prompt:
+Let's start with an alleged example of the first sort.
+
+### Your animal continues on without you
+
+#### Shoemaker's brain zap case
+
+prompt:
+Read Shoemaker's brain zap case:
+    quote:
+    If `philosophical amnesia' is taken to mean total and irretrievable loss of all memories of all kinds, then it, the claim that a person can survive such amnesia, is far more questionable. For what we are now imagining is something close to what has been called a `brain zap'---the total destruction of all the effects of the person's past experiences, learning, reasoning, deliberation, and so on...Suppose that in a terrible accident a person suffers brain damage amounting to a total brain zap, and that somehow the surgeons manage to repair the brain in such a way that its possessor is able to start again...Eventually that body is the body of someone with the mental life of a mature human being...It is anything but obvious that this person would be the person who had the body prior to the accident. So if total amnesia means this sort of brain zap, it is far from uncontroversial---indeed it seems just false---that it is something a person could survive.
+
+prompt:
+This is supposed to be a case where at the start there is a person and their animal, and then an accident occurs, and afterwards the animal continues on without the original person (a new individual begins to "reside in" that same animal). 
+
+Thus the animal and the original person are not one and the same. 
+
+prompt:
+What is your intuitive reaction to this case? Does the original person no longer exist in the latter half of the timeline?
+
+#### Snowdon's response to the brain zap case
+
+
+prompt:
+Snowdon's primary response is to get you to question Shoemaker's judgement that the animal continues on without the original person by having you *personalize* the example.
+
+prompt:
+First he asks you to imagine that you have a son, and that he is the one who suffers this brain zap. Would you really think that your son has not survived?
+
+Snowdon writes:
+    quote:
+    But is this how it seems? I think not, and the way to see this is to redescribe the case in terms of designators which better capture how it really seems. Thus if my son were to suffer a zap, but remain alive and I looked after him, does it not seem that I was looking after him, my son, the very person for whom I earlier cherished hopes, and would still continue to cherish hopes? And if a doctor were to say that he could repair the brain so that it began functioning again, and consciousness, learning, and thought would reappear, that would seem to me absolutely wonderful. Indeed, to make to the doctor a Shoemakerian speech explaining that this possibility is really of no personal importance to me, since it will merely result in a new and hitherto unknown person, and certainly not my son, would surely seem quite mad.
+
+prompt:
+Here is Snowdon again, asking you to imagine that you have a daughter, and that she is the one who is imperiled in the scenario:
+    quote:
+    I wish to describe a related case and consider how it seems. Suppose that my daughter suffers a massive dose of an unusual type of radiation as a result of working in a hospital. Within hours she has passed into a deep coma. How would I regard what might come next? The overwhelmingly natural way to think is, surely, that my daughter is there in a coma, and that we can only wait and see whether she can recover from the coma or not. Even if she can recover we will need to see whether the radiation will have done massive damage to her psychological capacities or not. If it should turn out that the radiation has zapped her, but recovery is possible, no one, and certainly not me, her father, would think of that as a process for creating some new person, requiring a new name, and unrelated to anyone else previously there.
+
+Shoemaker's view implies that what we would normally think of as the daughter *recovering* from the radiation damage is actually a new individual coming to exist.
+
+prompt:
+Beyond asking you to personalize the examples to better judge how it truly seems, Snowdon makes a couple of further points.
+
+prompt:
+The first is: if Shoemaker is right that a *total* brain zap means the end of an individual's existence, then what if it is not a total brain zap? How much of a zap might a person survive?
+
+What if it's 1 memory short of being a total zap? What if it's 2, 3, etc.?
+
+prompt:
+The second is: we might see our memories, beliefs, personality traits, and so on, as precious; we might be very strongly attached to them. So losing them all might seem akin to simply being destroyed.
+
+But what if a person views their memories and other psychological traits as a huge burden? What if they wish they were rid of them? Might such a person voluntarily undergo a brain zap? 
+
+We might feel uncomfortable with someone making such a decision. But Shomeaker's view implies that it would be a way of *committing suicide*. 
+
+Does that really seem like the right way to view such a choice? 
+
+prompt:
+Snowdon concludes:
+    quote:
+    The unavoidable conclusion, I believe, is that Shoemaker, and
+    those who make such claims, have lost touch with the reality of how such cases do seem to us. In fact, it seems to me quite hard, in the light of the totality of considerations, not to assert what Shoemaker also denies, that it is actually uncontroversial that a brain zap is something that a person-by which is meant such things as our children, parents, and spouses-can survive.
+
+
+### You continue on without your animal
+
+prompt:
+Now let's look at some examples of the second sort---that is, examples where you supposedly continue on without your animal.
+
+#### The brain-state transfer device
+
+prompt:
+One supposed example of this second type involves imagining a device that somehow 
+
+
+
+
+
+
