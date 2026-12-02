@@ -116,10 +116,89 @@ Now let's look at some examples of the second sort---that is, examples where you
 #### The brain-state transfer device
 
 prompt:
-One supposed example of this second type involves imagining a device that somehow 
+One supposed example of this second type involves imagining a "brain-state transfer device" that somehow "cuts and pastes" the contents of your mind over to a different body. 
+
+prompt:
+Imagine someone, perhaps with an injured or diseased body, lying down in a machine. Beside them is an exactly similar looking machine in which is lying a lifeless body---a duplicate of theirs, but without the injury or disease present in their body now.
+
+At the push of a button, the machine cuts and pastes the contents of the person's mind from the first body over to the new, healthy body.
+
+The person in the second machine wakes up. They think of themselves as the first person. They have the beliefs, like and dislikes, memories, personality traits, and so on, of the first person. 
+
+    image:
+    images/mind-transfer-machine.svg
+
+prompt:
+If the person who emerges from the second machine *is* the person who entered in to the first machine, then that person has moved on, but the animal with which they were originally associated has been left behind.  
+
+This would show that that person and that animal are not actually one and the same. 
+
+prompt:
+So is the person who emerges from the second machine the very person who entered in to the first machine? Has the person "transferred" from a first body to a second?
+
+#### Snowdon's responses to the brain-state transfer device case
+
+prompt:
+Snowdon gives a few reasons resisting that conclusion.
+
+prompt:
+First, he points out that the second person *thinking* that they are the first person is not enough.
+    quote:
+    I want to make a case for thinking there is not even the appearance of plausibility in judging that the person actually transfers in cases like these. One argument for thinking that the person P1 does transfer needs setting aside immediately. It might be suggested, and we can allow that it is true, that the person P2 will think that they are P1. Since people can be wrong about their identity this fact has no conclusive bearing on the issue whether in fact P2 is P1...It also needs adding that although P2 will initially think that he or she is P1, this need not be an enduring element in P2's belief structure. Once P2 is told how he or she was created it might well drop the conviction of being P1.
+
+prompt:
+Second, Snowdon asks you to alter the details of the example a bit.
+
+The idea is to alter the details in a way that changes your judgement about the case, so that now you judge that the person does *not* transfer---and yet what was changed were *mere* details. They shouldn't matter.
+
+So the original judgement that the person transfers cannot be sustained. Holding on to it would imply that the person transfers in these other cases too. But they don't. 
+
+
+prompt:
+We set up the case so that it was natural to see the person who stepped into the machine being *saved* by the process.
+
+But what if the problem is with their mind, not their body, so this process wouldn't really do anything for them?
+
+    quote:
+    Suppose that the subject in question is a dementing old person. He has some beliefs and some memories, but is in many ways confused. Let us suppose that he is our father who was in his time a brilliant, witty, and opinionated person. Would anyone think that a process which deprived the animal in the bed of these mental features and reproduces them in another body had actually transported our father? Would all the caring instincts and emotional ties really transfer themselves to the item now housing the impoverished dementing psychology?
+
+prompt:
+Snowdon goes on:
+    quote:
+    Add to this the idea, already argued for in Chapter 6, but also there argued to be totally uncontroversial, that depriving a person of their psychology does not remove the person. 
+
+He's alluding to the brain zap case here. Removing a person's psychology doesn't destroy them. 
+
+In the scenario we are focusing on now, the cut and pasting, as it were, all happens in one fell swoop. But what if they happened separately, farther apart in time? 
+
+So imagine a scenario where there is no second machine/pod. The first machine just performs a brain zap on the person who steps inside.
+
+Perhaps people use it just as a way to escape their psychic pain, yet their families still want to be with them for a little while longer. 
+
+Now imagine that the first machine when performing the brain zap stores the information for awhile. And imagine that, in some other place, totally unbeknownst to the family, perhaps even while they are visiting their loved one, that person's mind/psychology is "downloaded" into a new body. 
+
+Are they all of a sudden no longer visiting their family member, because that person has transferred to a new location, right out from under their noses?
+
+
+prompt:
+Finally, Snowdon again brings up the problem of what to say when it's not a total transfer of psychology.
+    quote:
+    [S]uppose that the mechanism transfers 99 per cent of the cognitive structures but leaves 1 per cent behind. Does this constitute a person transfer? Suppose that it's 90 per cent and 10 per cent? It seems to me that even someone who is confident about the basic case would lack any confidence about what to say here. But, it seems reasonable to suggest, that if these cases are unclear, the one extreme case can hardly be thought of as definitely taking the person. Parallel difficulties arise as to what to judge if the scanning process takes time. Suppose that, rather like transferring one document onto a computer, it happens in stages. In fact, this is presumably what is envisaged. But at what stage has the person been removed from the first body? Who really can say? Who has the faintest idea? And when has the person been, as it were, downloaded? Again, no one could say. Against the background of all this uncertainty, how can it be sensible to maintain certainty that after it all a transfer will have occurred?
 
 
 
+#### Other cases
 
+prompt:
+There are other cases where it might be thought that a person continues on without their animal. 
 
+Most famously, there are brain-transplant cases, starting with Sydney Shoemaker. 
 
+These differ from the previous case in that a physical part of the original person is being carried over in to a different body.
+
+These are often regarded as the hardest cases for animalists to contend with, and they have offered a whole wide range of responses.
+
+%short answer questions
+%1. What is animalism, and why is not obviously correct? 
+%2. Sydney Shoemaker suggests that if, "in a terrible accident a person suffers brain damage amounting to a total brain zap," then that person is gone. They no longer exist. Snowdon gives reasons for saying the opposite, that is, that a total brain zap does not bring a person's existence to an end. What is meant in this debate by a "total brain zap," and what reasons does Snowdon give in favor of his position?
+%3. Some philosophers think that it's conceivable for a person to "transferred" from one body to another via a brain-state transfer device. If that were possible, why would that be a problem for animalism? And what reasons does Snowdon give for denying that the person would really transfer to a new body were this brain-state transfer to be performed?
