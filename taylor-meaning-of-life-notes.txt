@@ -1,3 +1,146 @@
 #Taylor - The Meaning of Life
 ## PHIL-1 Lecture notes
 
+## The central question - is life meaningful?
+
+prompt:
+Taylor is focused on, "the question whether life has any meaning." We want to get clear on what his answer is to this question. 
+
+## What makes for a meaningless life
+
+prompt:
+Taylor starts by proposing that we first form a clear picture of what a meaning*less* existence would be. Then, he says:
+    quote:
+    [P]erhaps we can take a step toward coping with our original question by seeing to what extent our lives, as we actually find them, resemble that image.
+
+prompt:
+So now read the first three paragraphs of the section titled Meaningless Existence.
+
+prompt:
+So what's an example of a meaningless life, according to Taylor?
+
+note:
+The life of Sisyphus. The life of two persons who transport a stone back and forth over and over. The life of two groups of prisoners who first dig a hole only for the other to fill it over and over again. 
+
+In short, any life that consists simply of a, "repitious, cyclic activity that never comes to anything."
+
+
+## Objectively meaningful vs meaningful to you
+
+prompt:
+Now read the remaining four paragraphs of the section Meaningless Existence. 
+
+### Sisyphus's labors culminate in a "beautiful and enduring temple" (objectively meaningful)
+
+prompt:
+In the first paragraph, Taylor adds a twist to the original myth of Sisyphus. What's the twist? What does he ask us to imagine?
+
+note:
+That:
+    quote:
+    these stones, instead of rolling back to their places as if they had never been moved, were assembled at the top of the hill and there incorporated, say, in a beautiful and enduring temple.
+
+prompt:
+And what would be different about Sisyphus's life if his labors culminated in the construction of this beautiful and enduring temple?
+
+note:
+His life would then have at least some meaning.
+    quote:
+    [T]hen the aspect of meaninglessness would disappear. His labors would then have a point, something would come of them all, and although one could perhaps still say it was not worth it, one could not say that the life of Sisyphus was devold of meaning altogether. Meaningfulness would at least have made an appearance, and we could see what it was.
+
+
+### Sisyphus deeply wants to push stones up a hill (meaningful to him)
+
+prompt:
+In the next paragraph, he imagines a different twist on the story of Sisyphus. What is the twist this time?
+
+note:
+    quote:
+    Let us suppose that the gods, while condemning Sisyphus to the fate just described, at the same time, as an afterthought, waxed perversely merciful by implanting in him a strange and irrational impulse; namely, a compulsive impulse to roll stones. 
+
+prompt:
+And, according to Taylor, would this make Sisyphus's life meaningful?
+
+note:
+No. 
+
+Sisyphus would now *see* his own life as meaningful---"his life is now filled with mission and meaning, and he seems to himself to have been given an entry to heaven."
+
+But, "The only change is in Sisyphus' view of them. The picture before was the image of meaningless activity and existence. It was created precisely to be an image of that. It has not lost that meaninglessness, it has now gained not the least shred of meaningfulness. The stones still roll back as before..." 
+
+## Are our lives objectively meaningful, or just meaningful to us?
+
+prompt:
+At the start of the next section, Taylor seems to summarize his conclusions so far:
+    quote:
+    Meaninglessness is essentially endless pointlessness, and meaningfulness is therefore the opposite. Activity, and even long, drawn-out and repetitive activity, has a meaning if it has some significant culmination, some more or less lasting end that can be considered to have been the direction and purpose of the activity.
+
+    But the descriptions so far also provide something else; namely, the suggestion of how an existence that is objectively meaningless, in this sense, can nevertheless acquire a meaning for him whose existence it is.
+
+prompt:
+Let's focus on the last line there, where Taylor talks about how, "an existence that is objectively meaningless, in this sense, can nevertheless acquire a meaning for him whose existence it is."
+
+prompt:
+When Taylor talks about an existence that is objectively meaningless, what does he mean?
+
+note:
+An existence that does *not* have, "some significant culmination, some more or less lasting end that can be considered to have been the direction and purpose of the activity."
+
+prompt:
+So, for Taylor, an objectively meaningful existence would be what?
+
+note:
+A life that *does* have, "some significant culmination, some more or less lasting end..."
+
+prompt:
+And how can an existence that is objectively meaningless, "nevertheless acquire a meaning for him whose existence it is"? What's an example like that which Taylor has already shared? 
+
+note:
+The example of Sisyphus "fulfilled"---Sisyphus once he has had this substance injected into his veins that makes him very much want to roll stones. 
+
+prompt:
+So we have this distinction between a life that is objectively meaningful, and one that is merely meaningful to the person that is living it.
+
+prompt:
+Taylor continues:
+    quote:
+    Now let us ask: Which of these pictures does life in fact resemble? 
+
+So what is Taylor asking? 
+
+note:
+He's asking is life---are our lives---objectively meaningful? Are our lives like Sisyphus's when he finally mangages to build that beautfiul temple? Or are they simply meaningful to us, like the life of Sisphyus fulfilled?
+
+### Taylor's answer
+
+prompt:
+So what's Taylor's answer? Well, read the rest of this section. 
+
+#### Our lives are not objectively meaningful
+
+prompt:
+So what is Taylor's answer?
+
+note:
+That our lives are not objectively meaningful. He writes:
+    quote:
+    This life of the world thus presents itself to our eyes as a vast machine, feeding on itself, running on and on forever to nothing. And we are part of that life. To be sure, we are not just the same, but the differences are not so great as we like to think; many are merely invented, and none really cancels the kind of meaninglessness that we found in Sisyphus and that we find all around, wherever anything lives.
+
+prompt:
+And why are our lives objectively meaningless, according to Taylor?
+
+note:
+Because they don't have any significant culmination, any lasting end. 
+
+prompt:
+Taylor writes:
+    quote:
+    We at one point imagined that the labors of Sisyphus finally culminated in the creation of a temple, but for this to make any difference it had to be a temple that would at least endure, adding beauty to the world for the remainder of time: Our achievements, even though they are often beautiful, are mostly bubbles.
+
+note:
+We might want to come back this. Does Taylor's view really make sense here? If I build a beautfiul temple that lasts for eternity then my life was meaningful, but not if I build a beautiful temple that lasts for 1,000 years? Why does meaning only kick in it at eternity?
+
+#### Our lives are meaningful to us
+
+prompt:
+So Taylor's view is that our lives are not objectively meaningful. But that's not the end of the story. 
