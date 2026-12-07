@@ -4,14 +4,20 @@
 ## The central question - is life meaningful?
 
 prompt:
-Taylor is focused on, "the question whether life has any meaning." We want to get clear on what his answer is to this question. 
-
-## What makes for a meaningless life
+Read the first paragraph.
 
 prompt:
-Taylor starts by proposing that we first form a clear picture of what a meaning*less* existence would be. Then, he says:
+So Taylor is focused on, "the question whether life has any meaning." We want to get clear on what his answer is to this question. 
+
+prompt:
+Read the second paragraph.
+
+prompt:
+So Taylor starts by proposing that we first form a clear picture of what a meaning*less* existence would be. Then, he says:
     quote:
     [P]erhaps we can take a step toward coping with our original question by seeing to what extent our lives, as we actually find them, resemble that image.
+
+## What makes for a meaningless life
 
 prompt:
 So now read the first three paragraphs of the section titled Meaningless Existence.
